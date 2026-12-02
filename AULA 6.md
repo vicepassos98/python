@@ -315,6 +315,7 @@ while True:
 Modifique o programa para que:
 
 - o usuário não consiga cadastrar o mesmo destino duas vezes;
+- o usurário tente remover um item que não está na lista
 - o programa informe quantos destinos existem na lista;
 - antes de apagar toda a lista, o programa pergunte:
 
