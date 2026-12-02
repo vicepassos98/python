@@ -317,11 +317,11 @@ Modifique o programa para que:
 - o usuário não consiga cadastrar o mesmo destino duas vezes;
 - o usurário tente remover um item que não está na lista
 - o programa informe quantos destinos existem na lista;
+- enumerar os itens da lista quando for visualizar
 - antes de apagar toda a lista, o programa pergunte:
 
 ```text
 Tem certeza? (S/N)
 ```
-
 Somente apague a lista se o usuário responder **S**.
-    notas.append(f"{entrada} {snome}: {média} - {sit}")
+
