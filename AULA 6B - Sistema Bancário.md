@@ -1,4 +1,53 @@
 # AULA 6B - Exercício Prático — Sistema Bancário em Python
+```python
+
+#vamos adicionar o histórico de transações
+#Pra isso vamos usar um lista
+#E adicionar essa opção no menu principal
+#Indique como "Extrato Completo"
+
+saldo=6700
+extrato=[]
+while True:
+    print("= Sistema de Saque 23 horas =")
+    print(".....Menu Princial...........")
+    print("1....Ver Saldo...............")
+    print("2....Depositar...............")
+    print("3....Sacar...................")
+    print("4....Extrato Completo........")
+    print("5....Encerrar................")
+    ghz=input("Selecione uma das operações")
+    if ghz=="1":
+        print("Saldo Atual: ")
+        print(f"..R${saldo}..")
+        print("-------------")
+    elif ghz=="2":
+        deposito=input("Digite o valor do depósito:")
+        try:
+            valor_deposito=float(deposito)
+            saldo=saldo+valor_deposito
+            print("Valor depositado com sucesso")
+        except:
+            print("Digite um Valor válido")
+    elif ghz=="3":
+        saque=input("Digite o valor do Saque: ")
+        try:
+            valor_saque=float(saque)
+            if valor_saque<=saldo:
+                saldo=saldo-valor_saque
+                print("Saque Realizado com Sucesso")
+            else:
+                print("Saldo Insuficiente")
+        except:
+            print("Digite um Valor válido")
+    elif ghz=="4":
+        print("O Banco 23 Horas Agradece sua Preferência")
+        print("===============2️⃣3️⃣🏧===================")
+        break
+    else:
+        print("Digite uma opção válida no Menu")
+
+```
 
 ## Objetivo
 
